@@ -1,0 +1,2930 @@
+{
+  "attacks": [
+    {
+      "name": "Beau's Bark",
+      "toHit": 6,
+      "damageString": "1d4+2 Bludgeoning",
+      "notes": "Simple, Light, Thrown, Nick, Range (20/60)"
+    },
+    {
+      "name": "Beau's Bite",
+      "toHit": 6,
+      "damageString": "1d8+2 Bludgeoning",
+      "notes": "Martial, Versatile, Push"
+    },
+    {
+      "name": "Crap Shot",
+      "toHit": 10,
+      "damageString": "1d8+4 Piercing",
+      "notes": "Simple, Ammunition, Loading, Range, Two-Handed, Slow, Range (80/320)"
+    },
+    {
+      "name": "Unarmed Strike",
+      "toHit": 6,
+      "damageString": "3 Bludgeoning",
+      "notes": ""
+    }
+  ],
+  "basicActions": [
+    "Attack",
+    "Magic",
+    "Dash",
+    "Disengage",
+    "Dodge",
+    "Help",
+    "Hide",
+    "Ready",
+    "Search",
+    "Utilize",
+    "Opportunity Attack",
+    "Grapple",
+    "Shove",
+    "Improvise",
+    "Two-Weapon Fighting",
+    "Interact with an Object",
+    "Study",
+    "Influence"
+  ],
+  "creatures": [],
+  "customSkills": [],
+  "level": 9,
+  "skills": [
+    {
+      "proficiencyLevel": 1,
+      "name": "Athletics",
+      "modifier": 2,
+      "statKey": "STR"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Acrobatics",
+      "modifier": 1,
+      "statKey": "DEX"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Sleight of Hand",
+      "modifier": 1,
+      "statKey": "DEX"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Stealth",
+      "modifier": 1,
+      "statKey": "DEX"
+    },
+    {
+      "proficiencyLevel": 3,
+      "name": "Arcana",
+      "modifier": 8,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "History",
+      "modifier": 4,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 3,
+      "name": "Investigation",
+      "modifier": 8,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Nature",
+      "modifier": 4,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Religion",
+      "modifier": 4,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Animal Handling",
+      "modifier": 1,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 3,
+      "name": "Insight",
+      "modifier": 5,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Medicine",
+      "modifier": 1,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 3,
+      "name": "Perception",
+      "modifier": 5,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Survival",
+      "modifier": 1,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Deception",
+      "modifier": 1,
+      "statKey": "CHA"
+    },
+    {
+      "proficiencyLevel": 3,
+      "name": "Intimidation",
+      "modifier": 5,
+      "statKey": "CHA"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Performance",
+      "modifier": 1,
+      "statKey": "CHA"
+    },
+    {
+      "proficiencyLevel": 1,
+      "name": "Persuasion",
+      "modifier": 0,
+      "statKey": "CHA"
+    }
+  ],
+  "spells": [
+    [
+      {
+        "name": "Mage Hand",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 minute",
+        "page": "PHB-2024 293",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/S"
+      },
+      {
+        "name": "Guidance",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB-2024 282",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S"
+      }
+    ],
+    [
+      {
+        "name": "Cure Wounds",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 230",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S"
+      },
+      {
+        "name": "Sanctuary",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1BA",
+        "duration": "1 minute",
+        "page": "PHB-2024 313",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Feather Fall",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,M",
+        "castingTime": "1R",
+        "duration": "1 minute",
+        "page": "PHB-2024 271",
+        "source": "Artificer",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/M"
+      },
+      {
+        "name": "Expeditious Retreat",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1BA",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB-2024 270",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, V/S"
+      },
+      {
+        "name": "Shield",
+        "canPrepare": false,
+        "alwaysPrepared": true,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1R",
+        "duration": "1 round",
+        "page": "PHB 275",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1Rnd, V/S"
+      },
+      {
+        "name": "Heroism",
+        "canPrepare": false,
+        "alwaysPrepared": true,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 250",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S"
+      },
+      {
+        "name": "Finger Guns",
+        "canPrepare": false,
+        "alwaysPrepared": true,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": true,
+        "toHit": 8,
+        "attackType": "Ranged",
+        "components": "",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": ""
+      },
+      {
+        "name": "Alarm",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "11m",
+        "duration": "8 hours",
+        "page": "PHB 211",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "D: 8h, V/S/M"
+      },
+      {
+        "name": "Detect Magic",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A + 10m",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 231",
+        "source": "Artificer",
+        "range": "Self/30 ft. Sphere",
+        "isRitual": true,
+        "isConcentration": true,
+        "notes": "D: 10m, 30 ft. Sphere, V/S"
+      },
+      {
+        "name": "Disguise Self",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 233",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Expeditious Retreat",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1BA",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 238",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, V/S"
+      },
+      {
+        "name": "Faerie Fire",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 239",
+        "source": "Artificer",
+        "range": "60 ft./20 ft. Cube",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, 20 ft. Cube, V"
+      },
+      {
+        "name": "False Life",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 239",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Feather Fall",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,M",
+        "castingTime": "1R",
+        "duration": "1 minute",
+        "page": "PHB 239",
+        "source": "Artificer",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/M"
+      },
+      {
+        "name": "Grease",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 minute",
+        "page": "PHB 246",
+        "source": "Artificer",
+        "range": "60 ft./10 ft. Square",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, 10 ft. Square, V/S/M"
+      },
+      {
+        "name": "Identify",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "11m",
+        "duration": "Instantaneous",
+        "page": "PHB 252",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "V/S/M"
+      },
+      {
+        "name": "Jump",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 minute",
+        "page": "PHB 254",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Longstrider",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 256",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Purify Food and Drink",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A + 10m",
+        "duration": "Instantaneous",
+        "page": "PHB 270",
+        "source": "Artificer",
+        "range": "10 ft./5 ft. Sphere",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "5 ft. Sphere, V/S"
+      },
+      {
+        "name": "Sanctuary",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1BA",
+        "duration": "1 minute",
+        "page": "PHB 272",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Absorb Elements",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "S",
+        "castingTime": "1R",
+        "duration": "1 round",
+        "page": "EE 150",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1Rnd, S"
+      },
+      {
+        "name": "Catapult",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "EE 150",
+        "source": "Artificer",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "S"
+      },
+      {
+        "name": "Snare",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "S,M",
+        "castingTime": "1m",
+        "duration": "8 hours",
+        "page": "XGtE 165",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 8h, S/M"
+      },
+      {
+        "name": "Tasha's Caustic Brew",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "TCoE 115",
+        "source": "Artificer",
+        "range": "Self/30 ft. Line",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, 30 ft. Line, V/S/M"
+      },
+      {
+        "name": "Faerie Fire",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB-2024 271",
+        "source": "Artificer",
+        "range": "60 ft./20 ft. Cube",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, 20 ft. Cube, V"
+      },
+      {
+        "name": "False Life",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB-2024 271",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S/M"
+      },
+      {
+        "name": "Purify Food and Drink",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A + 10m",
+        "duration": "Instantaneous",
+        "page": "PHB-2024 310",
+        "source": "Artificer",
+        "range": "10 ft./5 ft. Sphere",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "5 ft. Sphere, V/S"
+      },
+      {
+        "name": "Grease",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 minute",
+        "page": "PHB-2024 280",
+        "source": "Artificer",
+        "range": "60 ft./10 ft. Square",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, 10 ft. Square, V/S/M"
+      },
+      {
+        "name": "Jump",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1BA",
+        "duration": "1 minute",
+        "page": "PHB-2024 290",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Longstrider",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB-2024 293",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Cure Wounds",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB-2024 259",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S"
+      },
+      {
+        "name": "Detect Magic",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A + 10m",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB-2024 262",
+        "source": "Artificer",
+        "range": "Self/30 ft. Sphere",
+        "isRitual": true,
+        "isConcentration": true,
+        "notes": "D: 10m, 30 ft. Sphere, V/S"
+      },
+      {
+        "name": "Disguise Self",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB-2024 262",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Identify",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "11m",
+        "duration": "Instantaneous",
+        "page": "PHB-2024 287",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "V/S/M"
+      },
+      {
+        "name": "Alarm",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "11m",
+        "duration": "8 hours",
+        "page": "PHB-2024 239",
+        "source": "Artificer",
+        "range": "30 ft./20 ft. Cube",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "D: 8h, 20 ft. Cube, V/S/M"
+      },
+      {
+        "name": "Magic Missile",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 257",
+        "source": "Arcane Gauntlet",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "8 Charges (8/8), V/S"
+      }
+    ],
+    [
+      {
+        "name": "Heat Metal",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB-2024 284",
+        "source": "Artificer",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Enlarge/Reduce",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB-2024 268",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Rope Trick",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB-2024 312",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Warding Bond",
+        "canPrepare": false,
+        "alwaysPrepared": true,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 287",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Branding Smite",
+        "canPrepare": false,
+        "alwaysPrepared": true,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1BA",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 219",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V"
+      },
+      {
+        "name": "Aid",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "8 hours",
+        "page": "PHB 211",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 8h, V/S/M"
+      },
+      {
+        "name": "Alter Self",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 211",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Arcane Lock",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Until dispelled",
+        "page": "PHB 215",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: Until Dispelled, V/S/M"
+      },
+      {
+        "name": "Blur",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 219",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V"
+      },
+      {
+        "name": "Continual Flame",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Until dispelled",
+        "page": "PHB 227",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: Until Dispelled, V/S/M"
+      },
+      {
+        "name": "Darkvision",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "8 hours",
+        "page": "PHB 230",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 8h, V/S/M"
+      },
+      {
+        "name": "Enhance Ability",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 237",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Enlarge/Reduce",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 237",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Heat Metal",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 250",
+        "source": "Artificer",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Invisibility",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 254",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Lesser Restoration",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 255",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S"
+      },
+      {
+        "name": "Levitate",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 255",
+        "source": "Artificer",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, V/S/M"
+      },
+      {
+        "name": "Magic Mouth",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "11m",
+        "duration": "Until dispelled",
+        "page": "PHB 257",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "D: Until Dispelled, V/S/M"
+      },
+      {
+        "name": "Magic Weapon",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1BA",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 257",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Protection from Poison",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 270",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Rope Trick",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 272",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "See Invisibility",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 274",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Spider Climb",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 277",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Web",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 287",
+        "source": "Artificer",
+        "range": "60 ft./20 ft. Cube",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, 20 ft. Cube, V/S/M"
+      },
+      {
+        "name": "Pyrotechnics",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "EE 163",
+        "source": "Artificer",
+        "range": "60 ft./5 ft. Cube",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "5 ft. Cube, V/S"
+      },
+      {
+        "name": "Skywrite",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A + 10m",
+        "duration": "Concentration, up to 1 hour",
+        "page": "EE 165",
+        "source": "Artificer",
+        "range": "Sight",
+        "isRitual": true,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Aid",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "8 hours",
+        "page": "PHB-2024 239",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 8h, V/S/M"
+      },
+      {
+        "name": "Alter Self",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB-2024 239",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Arcane Lock",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Until dispelled",
+        "page": "PHB-2024 242",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: Until Dispelled, V/S/M"
+      },
+      {
+        "name": "Protection from Poison",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB-2024 310",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Blur",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB-2024 248",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V"
+      },
+      {
+        "name": "Levitate",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB-2024 291",
+        "source": "Artificer",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, V/S/M"
+      },
+      {
+        "name": "See Invisibility",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB-2024 314",
+        "source": "Artificer",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Lesser Restoration",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1BA",
+        "duration": "Instantaneous",
+        "page": "PHB-2024 291",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S"
+      },
+      {
+        "name": "Magic Mouth",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "11m",
+        "duration": "Until dispelled",
+        "page": "PHB-2024 295",
+        "source": "Artificer",
+        "range": "30 ft.",
+        "isRitual": true,
+        "isConcentration": false,
+        "notes": "D: Until Dispelled, V/S/M"
+      },
+      {
+        "name": "Magic Weapon",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1BA",
+        "duration": "1 hour",
+        "page": "PHB-2024 295",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Continual Flame",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Until dispelled",
+        "page": "PHB-2024 256",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: Until Dispelled, V/S/M"
+      },
+      {
+        "name": "Spider Climb",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB-2024 318",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Darkvision",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "8 hours",
+        "page": "PHB-2024 260",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 8h, V/S/M"
+      },
+      {
+        "name": "Invisibility",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB-2024 289",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Enhance Ability",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB-2024 268",
+        "source": "Artificer",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Web",
+        "canPrepare": true,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 16,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB-2024 340",
+        "source": "Artificer",
+        "range": "60 ft./20 ft. Cube",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, 20 ft. Cube, V/S/M"
+      }
+    ],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ],
+  "spellSlots": [
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        4
+      ],
+      "spell": 4,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        2
+      ],
+      "spell": 2,
+      "pactMagic": 0
+    },
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    }
+  ],
+  "actions": [
+    {
+      "type": 1,
+      "label": "Actions",
+      "actions": [
+        {
+          "name": "Infuse Item",
+          "limitedUse": {
+            "resetType": 4,
+            "maxUses": 3
+          },
+          "snippet": "Whenever you finish a long rest, you can touch up to 3 nonmagical objects, imbuing each of them with one of your artificer infusions, turning it into a magic item. You can attune yourself to the item the instant you infuse it, or you can forgo attunement so that someone else can attune to the item.  \r\n\r\nYour infusion remains in an item indefinitely, but when you die, the infusion vanishes after 4 days. The infusion also vanishes if you give up your knowledge of the infusion or you exceed your maximum number of infusions.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Magical Tinkering",
+          "limitedUse": {
+            "resetType": 4,
+            "maxUses": 4
+          },
+          "snippet": "Imbue a Tiny nonmagical object with a magical property of your choice: 5ft. radius light, up to 6 second long recorded message, emits odor or nonverbal sound, static visual effect including up to 25 words of text. You can affect a maximum of 4 objects at a time.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Nick (Light Hammer)",
+          "limitedUse": null,
+          "snippet": "<strong><em>Nick.</em></strong> When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. This extra attack can only be made once per turn.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Push (Warhammer)",
+          "limitedUse": null,
+          "snippet": "<strong><em>Push.</em></strong> If you hit a creature with Warhammer, you can push the creature up to 10 ft. straight away from you if it\u2019s Large or smaller.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Slow (Light Crossbow)",
+          "limitedUse": null,
+          "snippet": "<strong><em>Slow.</em></strong> If you hit a creature with a Light Crossbow and deal damage to the creature, you can reduce its Speed by 10 ft. until the start of your next turn. If the creature is hit more than once with this property, the Speed reduction doesn\u2019t exceed 10 ft.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Steel Defender",
+          "limitedUse": {
+            "resetType": 4,
+            "maxUses": 36
+          },
+          "snippet": "\u2022  <strong>Armor Class:</strong> 15\r\n\u2022  <strong>Speed:</strong> 40ft\r\n\u2022  <strong>Saving Throws:</strong> DEX +5, CON +6\r\n\u2022  <strong>Damage Immunities.</strong> poison.\r\n\u2022  <strong>Condition Immunities.</strong> charmed, exhaustion, poisoned.\r\n\u2022  <strong>Senses.</strong> darkvision 60 ft., passive Perception 18\r\n\u2022  <em><strong>Vigilant.</strong></em> The defender can\u2019t be surprised.\r\n<strong>Actions</strong>\r\n\u2022  <em><strong>Force-Empowered Rend.</strong> Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target you can see. <em>Hit:</em> <strong>1d8</strong>+4 force damage.\r\n\u2022  <em><strong>Repair (3/Day).</strong></em> The magical mechanisms inside the defender restore <strong>2d8+</strong>4 hit points to itself or to one construct or object within 5 feet of it.\r\n<strong>Reaction</strong>\r\n \u2022  <em><strong>Deflect Attack.</strong></em> The defender imposes disadvantage on the attack roll of one creature it can see that is within 5 feet of it, provided the attack roll is against a creature other than the defender.\r\n\r\n<strong>Hit Points:</strong> ",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Unarmed Strike",
+          "limitedUse": null,
+          "snippet": "You make a melee attack that involves using your body to deal one of the following effects:\r\n<em><strong>Damage.</strong></em> You make an attack roll against the creature, and on a hit, you deal 1 + STR Bludgeoning damage.\r\n<em><strong>Grapple.</strong></em> The target must succeed on a Str./Dex. (it chooses which) saving throw (DC = 8 + Prof. Bonus + Str.) or it has the Grappled condition.\r\n<em><strong>Shove.</strong></em> The target must succeed on a Str./Dex. (it chooses which) saving throw (DC = 8 + Prof. Bonus + Str.) or you can either push it 5 ft. away or cause it to have the Prone condition.",
+          "type": 1,
+          "activation": "1 Action"
+        }
+      ],
+      "spells": []
+    },
+    {
+      "type": 3,
+      "label": "Bonus Actions",
+      "actions": [
+        {
+          "name": "Second Wind",
+          "limitedUse": {
+            "resetType": 2,
+            "maxUses": 2
+          },
+          "snippet": "You can draw upon a limited well of physical and mental stamina and regain <strong>1d10</strong>+3 HP.\r\n\r\nYou can use this 2 times per Long Rest, and can regain one expended use when you finish a Short Rest.",
+          "type": 3,
+          "activation": "1 Bonus Action"
+        }
+      ],
+      "spells": []
+    },
+    {
+      "type": 4,
+      "label": "Reactions",
+      "actions": [
+        {
+          "name": "",
+          "limitedUse": {
+            "resetType": 3,
+            "maxUses": 6
+          },
+          "snippet": "As a reaction, the wearer can expend 1 charge to not be knocked prone.",
+          "type": 3,
+          "activation": "1 Reaction"
+        }
+      ],
+      "spells": []
+    },
+    {
+      "type": 8,
+      "label": "Special",
+      "actions": [
+        {
+          "name": "Action Surge",
+          "limitedUse": {
+            "resetType": 1,
+            "maxUses": 1
+          },
+          "snippet": "On your turn you can take one additional action, except the Magic action.\r\n\r\nYou can use this feature 1 time(s) until you finish a Short or Long Rest.",
+          "type": 3,
+          "activation": "Special"
+        },
+        {
+          "name": "Extra Attack",
+          "limitedUse": null,
+          "snippet": "You can attack twice, rather than once, whenever you take the Attack action on your turn.",
+          "type": 3,
+          "activation": "Special"
+        },
+        {
+          "name": "Improved Critical",
+          "limitedUse": null,
+          "snippet": "Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a d20 roll of 19 or 20.",
+          "type": 3,
+          "activation": "Special"
+        },
+        {
+          "name": "Relentless Endurance",
+          "limitedUse": {
+            "resetType": 2,
+            "maxUses": 1
+          },
+          "snippet": "When you are reduced to 0 HP but not killed, you can drop to 1 HP instead once per long rest.",
+          "type": 3,
+          "activation": "Special"
+        },
+        {
+          "name": "Tactical Mind",
+          "limitedUse": null,
+          "snippet": "When you fail an ability check, you can expend a use of Second Wind, and instead of regaining HP, you roll <strong>1d10</strong> and add the result to the ability check. If the check still fails, this use of Second Wind isn\u2019t expended.",
+          "type": 3,
+          "activation": "Special"
+        },
+        {
+          "name": "Tool Expertise",
+          "limitedUse": null,
+          "snippet": "Your proficiency bonus is doubled for any ability check you make that uses your proficiency with a tool.",
+          "type": 3,
+          "activation": "Special"
+        }
+      ],
+      "spells": []
+    }
+  ],
+  "attunedItems": [
+    {
+      "name": "Crap Shot",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "M'Lady",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Leather",
+      "quantity": 1,
+      "weight": 10
+    }
+  ],
+  "classes": [
+    {
+      "name": "Artificer",
+      "level": 6
+    },
+    {
+      "name": "Fighter",
+      "level": 3
+    }
+  ],
+  "classFeatures": [
+    {
+      "className": "Artificer",
+      "level": 6,
+      "features": [
+        {
+          "name": "Hit Points",
+          "page": "TCoE 10",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Proficiencies",
+          "page": "TCoE 10",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Magical Tinkering",
+          "page": "TCoE 11",
+          "levelScale": null,
+          "snippet": "Imbue a Tiny nonmagical object with a magical property of your choice: 5ft. radius light, up to 6 second long recorded message, emits odor or nonverbal sound, static visual effect including up to 25 words of text. You can affect a maximum of 4 objects at a time.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Magical Tinkering",
+              "limitedUse": {
+                "resetType": 4,
+                "maxUses": 4
+              },
+              "snippet": "Imbue a Tiny nonmagical object with a magical property of your choice: 5ft. radius light, up to 6 second long recorded message, emits odor or nonverbal sound, static visual effect including up to 25 words of text. You can affect a maximum of 4 objects at a time.",
+              "type": 3,
+              "activation": "1 Action"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Spellcasting",
+          "page": "TCoE 11",
+          "levelScale": null,
+          "snippet": "You can cast prepared artificer spells using INT as your spellcasting modifier (Spell DC 16, Spell Attack +8) and prepared artificer spells as rituals if they have the ritual tag. You must have a spellcasting focus \u2014 specifically thieves\u2019 tools or some kind of artisan\u2019s tool \u2014 in hand when you cast any spell with this feature.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Infuse Item",
+          "page": "TCoE 12",
+          "levelScale": {
+            "id": 109653,
+            "level": 6,
+            "description": "3 infused items",
+            "dice": null,
+            "fixedValue": 3
+          },
+          "snippet": "Whenever you finish a long rest, you can touch up to 3 nonmagical objects, imbuing each of them with one of your artificer infusions, turning it into a magic item. You can attune yourself to the item the instant you infuse it, or you can forgo attunement so that someone else can attune to the item.  \r\n\r\nYour infusion remains in an item indefinitely, but when you die, the infusion vanishes after 4 days. The infusion also vanishes if you give up your knowledge of the infusion or you exceed your maximum number of infusions. ",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Infuse Item",
+              "limitedUse": {
+                "resetType": 4,
+                "maxUses": 3
+              },
+              "snippet": "Whenever you finish a long rest, you can touch up to 3 nonmagical objects, imbuing each of them with one of your artificer infusions, turning it into a magic item. You can attune yourself to the item the instant you infuse it, or you can forgo attunement so that someone else can attune to the item.  \r\n\r\nYour infusion remains in an item indefinitely, but when you die, the infusion vanishes after 4 days. The infusion also vanishes if you give up your knowledge of the infusion or you exceed your maximum number of infusions.",
+              "type": 3,
+              "activation": "1 Action"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Artificer Infusions",
+          "page": "TCoE 12",
+          "levelScale": null,
+          "snippet": "You have invented numerous magical  infusions that rapidly create magic items. Each infusion tells you the type of item that can receive it and if the resulting magic item requires attunement.\r\nSome infusions specify a minimum artificer level, and unless an infusion\u2019s description says otherwise, you can\u2019t learn it more than once.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Artificer Specialist",
+          "page": "TCoE 13",
+          "levelScale": null,
+          "snippet": "The type of specialist are:",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": [
+            {
+              "type": 7,
+              "value": "Battle Smith"
+            }
+          ]
+        },
+        {
+          "name": "The Right Tool for the Job",
+          "page": "TCoE 13",
+          "levelScale": null,
+          "snippet": "With thieves\u2019 tools or artisan\u2019s tools in hand, you can magically create one set of artisan\u2019s tools in an unoccupied space within 5 feet of you. This creation requires 1 hour of uninterrupted work, which can coincide with a short or long rest. Though the product of magic, the tools are nonmagical, and they vanish when you use this feature again.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "The Right Tool for the Job",
+              "limitedUse": null,
+              "snippet": "With thieves\u2019 tools or artisan\u2019s tools in hand, you can magically create one set of nonmagical artisan\u2019s tools. They vanish when you use this feature again.",
+              "type": 3,
+              "activation": "1 Hour"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Tool Proficiency",
+          "page": "TCoE 19",
+          "levelScale": null,
+          "snippet": "You gain proficiency with smith\u2019s tools. If you already have this proficiency, you gain proficiency with one other type of artisan\u2019s tools of your choice.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Battle Smith Spells",
+          "page": "TCoE 19",
+          "levelScale": null,
+          "snippet": "You always have certain spells prepared after you reach particular levels in this class, as shown in the Battle Smith Spells table.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Battle Ready",
+          "page": "TCoE 19",
+          "levelScale": null,
+          "snippet": "You gain proficiency with martial weapons and when you attack with a magic weapon, you can use your Intelligence modifier, instead of Strength or Dexterity modifier, for the attack and damage rolls.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Steel Defender",
+          "page": "TCoE 19",
+          "levelScale": null,
+          "snippet": "You have created a Steel Defender, that obeys your commands. In combat, the steel defender shares your initiative count, but it takes its turn immediately after yours.\r\nIt can move and use its reaction on its own, but the only action it takes on its turn is the Dodge action.\r\nIf you expend your bonus action, you can command it to take an action from its stat block, or some other action.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Steel Defender",
+              "limitedUse": {
+                "resetType": 4,
+                "maxUses": 36
+              },
+              "snippet": "\u2022  <strong>Armor Class:</strong> 15\r\n\u2022  <strong>Speed:</strong> 40ft\r\n\u2022  <strong>Saving Throws:</strong> DEX +5, CON +6\r\n\u2022  <strong>Damage Immunities.</strong> poison.\r\n\u2022  <strong>Condition Immunities.</strong> charmed, exhaustion, poisoned.\r\n\u2022  <strong>Senses.</strong> darkvision 60 ft., passive Perception 18\r\n\u2022  <em><strong>Vigilant.</strong></em> The defender can\u2019t be surprised.\r\n<strong>Actions</strong>\r\n\u2022  <em><strong>Force-Empowered Rend.</strong> Melee Weapon Attack:</em> +8 to hit, reach 5 ft., one target you can see. <em>Hit:</em> <strong>1d8</strong>+4 force damage.\r\n\u2022  <em><strong>Repair (3/Day).</strong></em> The magical mechanisms inside the defender restore <strong>2d8+</strong>4 hit points to itself or to one construct or object within 5 feet of it.\r\n<strong>Reaction</strong>\r\n \u2022  <em><strong>Deflect Attack.</strong></em> The defender imposes disadvantage on the attack roll of one creature it can see that is within 5 feet of it, provided the attack roll is against a creature other than the defender.\r\n\r\n<strong>Hit Points:</strong> ",
+              "type": 3,
+              "activation": "1 Action"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Ability Score Improvement",
+          "page": "TCoE 13",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Extra Attack",
+          "page": "TCoE 20",
+          "levelScale": null,
+          "snippet": "You can attack twice, rather than once, whenever you take the Attack action on your turn.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Extra Attack",
+              "limitedUse": null,
+              "snippet": "You can attack twice, rather than once, whenever you take the Attack action on your turn.",
+              "type": 3,
+              "activation": "Special"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Tool Expertise",
+          "page": "TCoE 13",
+          "levelScale": null,
+          "snippet": "Your proficiency bonus is doubled for any ability check you make that uses your proficiency with a tool.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Tool Expertise",
+              "limitedUse": null,
+              "snippet": "Your proficiency bonus is doubled for any ability check you make that uses your proficiency with a tool.",
+              "type": 3,
+              "activation": "Special"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "className": "Fighter",
+      "level": 3,
+      "features": [
+        {
+          "name": "Core Fighter Traits",
+          "page": "PHB-2024 91",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Fighting Style",
+          "page": "PHB-2024 91",
+          "levelScale": null,
+          "snippet": "You gain a Fighting Style feat of your choice, and whenever you gain a Fighter level, you can replace the feat you chose with a different Fighting Style feat.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Second Wind",
+          "page": "PHB-2024 91",
+          "levelScale": {
+            "id": 1605322,
+            "level": 1,
+            "description": "Second Wind uses",
+            "dice": null,
+            "fixedValue": 2
+          },
+          "snippet": "As a Bonus Action, you can draw upon a limited well of physical and mental stamina and regain <strong>1d10</strong>+3 HP.\r\n\r\nYou can use this 2 times per Long Rest, and can regain one expended use when you finish a Short Rest.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Second Wind",
+              "limitedUse": {
+                "resetType": 2,
+                "maxUses": 2
+              },
+              "snippet": "You can draw upon a limited well of physical and mental stamina and regain <strong>1d10</strong>+3 HP.\r\n\r\nYou can use this 2 times per Long Rest, and can regain one expended use when you finish a Short Rest.",
+              "type": 3,
+              "activation": "1 Bonus Action"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Weapon Mastery",
+          "page": "PHB-2024 91",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Action Surge",
+          "page": "PHB-2024 91",
+          "levelScale": {
+            "id": 1605325,
+            "level": 1,
+            "description": "Action Surge uses",
+            "dice": null,
+            "fixedValue": 1
+          },
+          "snippet": "On your turn you can take one additional action, except the Magic action.\r\n\r\nYou can use this feature 1 time(s) until you finish a Short or Long Rest.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Action Surge",
+              "limitedUse": {
+                "resetType": 1,
+                "maxUses": 1
+              },
+              "snippet": "On your turn you can take one additional action, except the Magic action.\r\n\r\nYou can use this feature 1 time(s) until you finish a Short or Long Rest.",
+              "type": 3,
+              "activation": "Special"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Tactical Mind",
+          "page": "PHB-2024 91",
+          "levelScale": null,
+          "snippet": "When you fail an ability check, you can expend a use of Second Wind, and instead of regaining HP, you roll <strong>1d10</strong> and add the result to the ability check. If the check still fails, this use of Second Wind isn\u2019t expended.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Tactical Mind",
+              "limitedUse": null,
+              "snippet": "When you fail an ability check, you can expend a use of Second Wind, and instead of regaining HP, you roll <strong>1d10</strong> and add the result to the ability check. If the check still fails, this use of Second Wind isn\u2019t expended.",
+              "type": 3,
+              "activation": "Special"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Fighter Subclass",
+          "page": "PHB-2024 92",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": [
+            {
+              "type": 7,
+              "value": "Champion"
+            }
+          ]
+        },
+        {
+          "name": "Improved Critical",
+          "page": "PHB-2024 96",
+          "levelScale": {
+            "id": 1605420,
+            "level": 3,
+            "description": "Expanded Critical",
+            "dice": null,
+            "fixedValue": 19
+          },
+          "snippet": "Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a d20 roll of 19-20.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Improved Critical",
+              "limitedUse": null,
+              "snippet": "Your attack rolls with weapons and Unarmed Strikes can score a Critical Hit on a d20 roll of 19 or 20.",
+              "type": 3,
+              "activation": "Special"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Remarkable Athlete",
+          "page": "PHB-2024 96",
+          "levelScale": null,
+          "snippet": "You have Advantage on Initiative and Strength (Athletic) checks. \r\n\r\nImmediately after you score a Critical Hit, you can move up to half your Speed without provoking Opportunity Attacks.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        }
+      ]
+    }
+  ],
+  "feats": [
+    {
+      "name": "Archery",
+      "page": "PHB-2024 209",
+      "snippet": "You gain a +2 bonus to attack rolls with Ranged weapons.",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Weapon Mastery",
+      "page": "PHB-2024 91",
+      "snippet": "",
+      "options": [
+        {
+          "name": "Light Crossbow (Slow)",
+          "page": "",
+          "snippet": "<strong><em>Slow.</em></strong> If you hit a creature with a Light Crossbow and deal damage to the creature, you can reduce its Speed by 10 ft. until the start of your next turn. If the creature is hit more than once with this property, the Speed reduction doesn\u2019t exceed 10 ft.",
+          "spells": [],
+          "actions": []
+        },
+        {
+          "name": "Light Hammer (Nick)",
+          "page": "",
+          "snippet": "<strong><em>Nick.</em></strong> When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. This extra attack can only be made once per turn.",
+          "spells": [],
+          "actions": []
+        },
+        {
+          "name": "Warhammer (Push)",
+          "page": "",
+          "snippet": "<strong><em>Push.</em></strong> If you hit a creature with Warhammer, you can push the creature up to 10 ft. straight away from you if it\u2019s Large or smaller.",
+          "spells": [],
+          "actions": []
+        }
+      ],
+      "spells": [],
+      "actions": [
+        {
+          "name": "Push (Warhammer)",
+          "limitedUse": null,
+          "snippet": "<strong><em>Push.</em></strong> If you hit a creature with Warhammer, you can push the creature up to 10 ft. straight away from you if it\u2019s Large or smaller.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Nick (Light Hammer)",
+          "limitedUse": null,
+          "snippet": "<strong><em>Nick.</em></strong> When you make the extra attack of the Light property, you can make it as part of the Attack action instead of as a Bonus Action. This extra attack can only be made once per turn.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Slow (Light Crossbow)",
+          "limitedUse": null,
+          "snippet": "<strong><em>Slow.</em></strong> If you hit a creature with a Light Crossbow and deal damage to the creature, you can reduce its Speed by 10 ft. until the start of your next turn. If the creature is hit more than once with this property, the Speed reduction doesn\u2019t exceed 10 ft.",
+          "type": 3,
+          "activation": "1 Action"
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "name": "Bag of Holding",
+      "quantity": 1,
+      "weight": 15
+    },
+    {
+      "name": "Arcane Gauntlet",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Bag of Legos",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "The Multi Artisan Tool",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Crap Shot",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "M'Lady",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Dork Ass Glasses of Perception",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Scale Mail",
+      "quantity": 1,
+      "weight": 45
+    },
+    {
+      "name": "Shield",
+      "quantity": 1,
+      "weight": 6
+    },
+    {
+      "name": "Leather",
+      "quantity": 1,
+      "weight": 10
+    },
+    {
+      "name": "Beau's Bark",
+      "quantity": 1,
+      "weight": 2
+    },
+    {
+      "name": "Slingshot",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Beau's Bite",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Crossbow Bolts",
+      "quantity": 20,
+      "weight": 1.5
+    },
+    {
+      "name": "Backpack",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Potion of Healing",
+      "quantity": 1,
+      "weight": 0.5
+    },
+    {
+      "name": "Thieves' Tools",
+      "quantity": 1,
+      "weight": 1
+    },
+    {
+      "name": "Boots",
+      "quantity": 0,
+      "weight": 0
+    },
+    {
+      "name": "Glasses of Perceiving",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Crowbar",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Hammer",
+      "quantity": 1,
+      "weight": 3
+    },
+    {
+      "name": "Piton",
+      "quantity": 10,
+      "weight": 2.5
+    },
+    {
+      "name": "Rations (1 day)",
+      "quantity": 10,
+      "weight": 20
+    },
+    {
+      "name": "Rope, Hempen (50 feet)",
+      "quantity": 1,
+      "weight": 10
+    },
+    {
+      "name": "Tinderbox",
+      "quantity": 1,
+      "weight": 1
+    },
+    {
+      "name": "Torch",
+      "quantity": 10,
+      "weight": 10
+    },
+    {
+      "name": "Waterskin",
+      "quantity": 1,
+      "weight": 5
+    }
+  ],
+  "race": "Half-Orc",
+  "racialTraits": [
+    {
+      "name": "Ability Score Increase",
+      "page": "BR 41",
+      "snippet": "Your Strength score increases by 2, and your Constitution score increases by 1.",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Darkvision",
+      "page": "BR 41",
+      "snippet": "You can see in darkness (shades of gray) up to 60 ft.",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Menacing",
+      "page": "BR 41",
+      "snippet": "You gain proficiency in the Intimidation skill.",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Relentless Endurance",
+      "page": "BR 41",
+      "snippet": "When you are reduced to 0 HP but not killed, you can drop to 1 HP instead once per long rest.",
+      "options": [],
+      "spells": [],
+      "actions": [
+        {
+          "name": "Relentless Endurance",
+          "limitedUse": {
+            "resetType": 2,
+            "maxUses": 1
+          },
+          "snippet": "When you are reduced to 0 HP but not killed, you can drop to 1 HP instead once per long rest.",
+          "type": 3,
+          "activation": "Special"
+        }
+      ]
+    },
+    {
+      "name": "Savage Attacks",
+      "page": "BR 41",
+      "snippet": "When you score a critical hit, roll one of the weapon\u2019s dice one additional time and add it to the extra damage.",
+      "options": [],
+      "spells": [],
+      "actions": []
+    }
+  ],
+  "savingThrowSummaries": [],
+  "background": "Custom Background",
+  "defenses": {
+    "resistances": [],
+    "immunities": [],
+    "vulnerabilities": []
+  },
+  "hitDice": [
+    {
+      "dice": {
+        "diceCount": 6,
+        "diceValue": 8,
+        "diceMultiplier": null,
+        "diceString": null,
+        "fixedValue": null
+      },
+      "diceString": "6d8"
+    },
+    {
+      "dice": {
+        "diceCount": 3,
+        "diceValue": 10,
+        "diceMultiplier": null,
+        "diceString": null,
+        "fixedValue": null
+      },
+      "diceString": "3d10"
+    }
+  ],
+  "hitPointMax": 69,
+  "passivePerception": 15,
+  "passiveInsight": 15,
+  "passiveInvestigation": 18,
+  "proficiencies": [
+    "Arcana",
+    "Constitution Saving Throws",
+    "Firearms",
+    "Insight",
+    "Intelligence Saving Throws",
+    "Intimidation",
+    "Investigation",
+    "Light Armor",
+    "Martial Weapons",
+    "Mason's Tools",
+    "Medium Armor",
+    "Perception",
+    "Shields",
+    "Simple Weapons",
+    "Smith's Tools",
+    "Thieves' Tools",
+    "Tinker's Tools",
+    "Vehicles (Land)"
+  ],
+  "proficiencyGroups": [
+    {
+      "label": "Armor",
+      "proficiencies": [
+        "Light Armor",
+        "Medium Armor",
+        "Shields"
+      ]
+    },
+    {
+      "label": "Weapons",
+      "proficiencies": [
+        "Firearms",
+        "Martial Weapons",
+        "Simple Weapons"
+      ]
+    },
+    {
+      "label": "Tools",
+      "proficiencies": [
+        "Mason's Tools",
+        "Smith's Tools",
+        "Thieves' Tools",
+        "Tinker's Tools",
+        "Vehicles (Land)"
+      ]
+    },
+    {
+      "label": "Languages",
+      "proficiencies": [
+        "Common",
+        "Goblin",
+        "Orc"
+      ]
+    }
+  ],
+  "spellcastingInfo": {
+    "classNames": [
+      "Artificer"
+    ],
+    "spellcastingAbilities": [
+      "INT"
+    ],
+    "spellSaveDifficulties": [
+      16
+    ],
+    "spellAttackBonuses": [
+      8
+    ]
+  },
+  "armorClass": 16,
+  "encumberedWeight": 210,
+  "initiative": 1,
+  "pushDragLiftWeight": 420,
+  "senses": [
+    {
+      "label": "Blindsight",
+      "distance": 0
+    },
+    {
+      "label": "Darkvision",
+      "distance": 60
+    },
+    {
+      "label": "Tremorsense",
+      "distance": 0
+    },
+    {
+      "label": "Truesight",
+      "distance": 0
+    },
+    {
+      "label": "Unknown",
+      "distance": 0
+    }
+  ],
+  "speeds": [
+    {
+      "distance": 60,
+      "type": 1,
+      "source": "",
+      "name": "Walking"
+    },
+    {
+      "distance": 0,
+      "type": 4,
+      "source": "",
+      "name": "Flying"
+    },
+    {
+      "distance": 0,
+      "type": 3,
+      "source": "",
+      "name": "Climbing"
+    },
+    {
+      "distance": 0,
+      "type": 2,
+      "source": "",
+      "name": "Burrowing"
+    },
+    {
+      "distance": 0,
+      "type": 5,
+      "source": "",
+      "name": "Swimming"
+    }
+  ],
+  "stats": [
+    {
+      "display": {
+        "primary": "+2",
+        "secondary": "14"
+      },
+      "score": 14,
+      "modifier": 2,
+      "savingThrow": 2,
+      "savingThrowProficiencyLevel": 1,
+      "key": "str",
+      "name": "Strength"
+    },
+    {
+      "display": {
+        "primary": "+1",
+        "secondary": "12"
+      },
+      "score": 12,
+      "modifier": 1,
+      "savingThrow": 1,
+      "savingThrowProficiencyLevel": 1,
+      "key": "dex",
+      "name": "Dexterity"
+    },
+    {
+      "display": {
+        "primary": "+2",
+        "secondary": "15"
+      },
+      "score": 15,
+      "modifier": 2,
+      "savingThrow": 6,
+      "savingThrowProficiencyLevel": 3,
+      "key": "con",
+      "name": "Constitution"
+    },
+    {
+      "display": {
+        "primary": "+4",
+        "secondary": "18"
+      },
+      "score": 18,
+      "modifier": 4,
+      "savingThrow": 8,
+      "savingThrowProficiencyLevel": 3,
+      "key": "int",
+      "name": "Intelligence"
+    },
+    {
+      "display": {
+        "primary": "+1",
+        "secondary": "12"
+      },
+      "score": 12,
+      "modifier": 1,
+      "savingThrow": 1,
+      "savingThrowProficiencyLevel": 1,
+      "key": "wis",
+      "name": "Wisdom"
+    },
+    {
+      "display": {
+        "primary": "+1",
+        "secondary": "12"
+      },
+      "score": 12,
+      "modifier": 1,
+      "savingThrow": 1,
+      "savingThrowProficiencyLevel": 1,
+      "key": "cha",
+      "name": "Charisma"
+    }
+  ],
+  "totalWeight": 157.5,
+  "xp": "(Milestone)",
+  "characteristics": {
+    "age": null,
+    "height": null,
+    "weight": null,
+    "eyes": null,
+    "skin": null,
+    "hair": null,
+    "size": "Medium",
+    "faith": null,
+    "gender": null,
+    "alignment": "Neutral Good"
+  },
+  "currencies": {
+    "cp": 0,
+    "sp": 0,
+    "gp": 472,
+    "ep": 0,
+    "pp": 0
+  },
+  "languages": [
+    "Common",
+    "Orc",
+    "Goblin"
+  ],
+  "name": "Augustus Farnsworth",
+  "notes": {
+    "allies": null,
+    "personalPossessions": null,
+    "otherHoldings": null,
+    "organizations": null,
+    "enemies": null,
+    "backstory": null,
+    "otherNotes": null
+  },
+  "proficiencyBonus": 4,
+  "traits": {
+    "personalityTraits": "I\u2019m always polite and respectful.\nI face problems head-on. A simple, direct solution is the best path to success.",
+    "ideals": "Live and Let Live. Ideals aren\u2019t worth killing over or going to war for. (Neutral)\nGreater Good. Our lot is to lay down our lives in defense of others. (Good)",
+    "bonds": "I fight for those who cannot fight for themselves.\nI would still lay down my life for the people I served with.",
+    "flaws": "My hatred of my enemies is blind and unreasoning.\nI made a terrible mistake in battle that cost many lives\u2014and I would do anything to keep that mistake secret.\nThe monstrous enemy we faced in battle still leaves me quivering with fear.",
+    "appearance": null
+  }
+}

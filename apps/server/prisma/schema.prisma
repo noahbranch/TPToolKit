@@ -1,0 +1,234 @@
+// This is your Prisma schema file.
+// Learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum UserRole {
+  PLAYER
+  DM
+}
+
+enum SessionState {
+  LOBBY
+  ACTIVE
+  ENDED
+}
+
+model User {
+  id           String   @id @default(cuid())
+  username     String   @unique
+  passwordHash String
+  displayName  String?
+  role         UserRole @default(PLAYER)
+  createdAt    DateTime @default(now())
+
+  characters     Character[]
+  hostedSessions Session[]      @relation("DMSessions")
+  sessionPlayers SessionPlayer[]
+}
+
+model Character {
+  id         String  @id @default(cuid())
+  userId     String
+  user       User    @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name       String
+  level      Int     @default(1)
+  xp         Int     @default(0)
+  race       String
+  class      String
+  subclass   String?
+  background String
+
+  // Ability scores
+  strength     Int @default(10)
+  dexterity    Int @default(10)
+  constitution Int @default(10)
+  intelligence Int @default(10)
+  wisdom       Int @default(10)
+  charisma     Int @default(10)
+
+  // Combat stats
+  maxHp            Int @default(0)
+  currentHp        Int @default(0)
+  tempHp           Int @default(0)
+  armorClass       Int @default(10)
+  speed            Int @default(30)
+  hitDiceRemaining Int @default(1)
+
+  // Complex data stored as JSON
+  spellSlotsUsed Json @default("{}")
+  equipment      Json @default("[]")
+  currency       Json @default("{\"gp\":0,\"sp\":0,\"cp\":0,\"ep\":0,\"pp\":0}")
+  spellsKnown    Json @default("[]")
+  features       Json @default("[]")
+  conditions     Json @default("[]")
+  notes          String @default("")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  sessionPlayers SessionPlayer[]
+  combatants     Combatant[]
+}
+
+model Session {
+  id       String       @id @default(cuid())
+  code     String       @unique // 6-char join code shown to players
+  name     String
+  dmUserId String
+  dm       User         @relation("DMSessions", fields: [dmUserId], references: [id])
+  state    SessionState @default(LOBBY)
+
+  createdAt DateTime  @default(now())
+  endedAt   DateTime?
+
+  players    SessionPlayer[]
+  encounters CombatEncounter[]
+}
+
+// ─── Reference / content tables ──────────────────────────────────────────────
+// Seeded from Open5e SRD; isHomebrew=true rows are user-created content.
+
+model Race {
+  id         String   @id @default(cuid())
+  slug       String   @unique
+  name       String
+  desc       String   @default("")
+  speed      Int      @default(30)
+  size       String   @default("Medium")
+  traits     String   @default("")
+  languages  String   @default("")
+  source     String   @default("wotc-srd")
+  isHomebrew Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+model GameClass {
+  id                  String   @id @default(cuid())
+  slug                String   @unique
+  name                String
+  desc                String   @default("")
+  hitDie              Int      @default(8)
+  profArmor           String   @default("")
+  profWeapons         String   @default("")
+  profSkills          String   @default("")
+  spellcastingAbility String   @default("")
+  isSpellcaster       Boolean  @default(false)
+  source              String   @default("wotc-srd")
+  isHomebrew          Boolean  @default(false)
+  createdAt           DateTime @default(now())
+}
+
+model Background {
+  id                 String   @id @default(cuid())
+  slug               String   @unique
+  name               String
+  desc               String   @default("")
+  skillProficiencies String   @default("")
+  equipment          String   @default("")
+  feature            String   @default("")
+  featureDesc        String   @default("")
+  source             String   @default("wotc-srd")
+  isHomebrew         Boolean  @default(false)
+  createdAt          DateTime @default(now())
+}
+
+model Weapon {
+  id         String   @id @default(cuid())
+  key        String   @unique
+  name       String
+  category   String   @default("")  // "Simple" or "Martial"
+  damageDice String   @default("")
+  damageType String   @default("")
+  properties Json     @default("[]") // string[]
+  source     String   @default("wotc-srd")
+  isHomebrew Boolean  @default(false)
+  createdAt  DateTime @default(now())
+}
+
+model Armor {
+  id                  String   @id @default(cuid())
+  key                 String   @unique
+  name                String
+  category            String   @default("")
+  acBase              Int      @default(10)
+  acAddDexmod         Boolean  @default(false)
+  acCapDexmod         Int?
+  strengthRequired    Int?
+  stealthDisadvantage Boolean  @default(false)
+  source              String   @default("wotc-srd")
+  isHomebrew          Boolean  @default(false)
+  createdAt           DateTime @default(now())
+}
+
+model Spell {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  name          String
+  desc          String   @default("")
+  higherLevel   String   @default("")
+  range         String   @default("")
+  components    String   @default("")
+  material      String   @default("")
+  ritual        Boolean  @default(false)
+  duration      String   @default("")
+  concentration Boolean  @default(false)
+  castingTime   String   @default("")
+  level         String   @default("")
+  levelInt      Int      @default(0)
+  school        String   @default("")
+  classes       String   @default("") // comma-separated class names from dnd_class
+  source        String   @default("wotc-srd")
+  isHomebrew    Boolean  @default(false)
+  createdAt     DateTime @default(now())
+}
+
+model SessionPlayer {
+  sessionId   String
+  session     Session   @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  userId      String
+  user        User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  characterId String
+  character   Character @relation(fields: [characterId], references: [id])
+  joinedAt    DateTime  @default(now())
+
+  @@id([sessionId, userId])
+}
+
+model CombatEncounter {
+  id        String  @id @default(cuid())
+  sessionId String
+  session   Session @relation(fields: [sessionId], references: [id], onDelete: Cascade)
+  round     Int     @default(1)
+  state     String  @default("active") // "active" | "ended"
+
+  createdAt DateTime @default(now())
+
+  combatants Combatant[]
+}
+
+model Combatant {
+  id          String          @id @default(cuid())
+  encounterId String
+  encounter   CombatEncounter @relation(fields: [encounterId], references: [id], onDelete: Cascade)
+
+  name        String
+  type        String  // "player" | "monster" | "npc"
+  characterId String? // set when type = "player"
+  character   Character? @relation(fields: [characterId], references: [id])
+  monsterSlug String? // Open5e monster slug, set when type = "monster"
+
+  initiative Int     @default(0)
+  currentHp  Int     @default(0)
+  maxHp      Int     @default(0)
+  armorClass Int     @default(10)
+  conditions Json    @default("[]")
+  isActive   Boolean @default(true)
+}

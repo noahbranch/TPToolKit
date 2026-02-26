@@ -1,0 +1,2553 @@
+{
+  "attacks": [
+    {
+      "name": "Blunderbuss (Exandria)",
+      "toHit": 2,
+      "damageString": "2d8+2 Piercing",
+      "notes": "Firearms, Reload, Misfire, Range (15/60)"
+    },
+    {
+      "name": "Crossbow, Light",
+      "toHit": 8,
+      "damageString": "1d8+2 Piercing",
+      "notes": "Simple, Ammunition, Loading, Range, Two-Handed, Slow, Range (80/320)"
+    },
+    {
+      "name": "Dagger of Sunset",
+      "toHit": 8,
+      "damageString": "1d4+2 Piercing",
+      "notes": "+1d8 Necrotic, Simple, Finesse, Light, Thrown, Nick, Range (20/60)"
+    },
+    {
+      "name": "Psychic Blade",
+      "toHit": 8,
+      "damageString": "2d6+2 Slashing",
+      "notes": "+2d6 Psychic, 2/2 Charges, Martial, Two-Handed, Graze, Finesse"
+    },
+    {
+      "name": "Staff of the Magi",
+      "toHit": 8,
+      "damageString": "1d6+2 Bludgeoning",
+      "notes": "38/50 Charges, Simple, Versatile, Topple"
+    },
+    {
+      "name": "Chill Touch",
+      "toHit": 14,
+      "damageString": "4d8 Necrotic",
+      "notes": "D: 1Rnd, V/S"
+    },
+    {
+      "name": "Eldritch Blast",
+      "toHit": 14,
+      "damageString": "1d10+6 Force",
+      "notes": "Count: 4, V/S"
+    },
+    {
+      "name": "Unarmed Strike",
+      "toHit": 6,
+      "damageString": "1 Bludgeoning",
+      "notes": ""
+    }
+  ],
+  "basicActions": [
+    "Attack",
+    "Magic",
+    "Dash",
+    "Disengage",
+    "Dodge",
+    "Help",
+    "Hide",
+    "Ready",
+    "Search",
+    "Utilize",
+    "Opportunity Attack",
+    "Grapple",
+    "Shove",
+    "Improvise",
+    "Two-Weapon Fighting",
+    "Interact with an Object",
+    "Study",
+    "Influence"
+  ],
+  "creatures": [],
+  "customSkills": [],
+  "level": 20,
+  "skills": [
+    {
+      "proficiencyLevel": 2,
+      "name": "Athletics",
+      "modifier": 3,
+      "statKey": "STR"
+    },
+    {
+      "proficiencyLevel": 4,
+      "name": "Acrobatics",
+      "modifier": 14,
+      "statKey": "DEX"
+    },
+    {
+      "proficiencyLevel": 4,
+      "name": "Sleight of Hand",
+      "modifier": 14,
+      "statKey": "DEX"
+    },
+    {
+      "proficiencyLevel": 4,
+      "name": "Stealth",
+      "modifier": 14,
+      "statKey": "DEX"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Arcana",
+      "modifier": 5,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "History",
+      "modifier": 5,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Investigation",
+      "modifier": 5,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Nature",
+      "modifier": 5,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Religion",
+      "modifier": 5,
+      "statKey": "INT"
+    },
+    {
+      "proficiencyLevel": 3,
+      "name": "Animal Handling",
+      "modifier": 7,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Insight",
+      "modifier": 4,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Medicine",
+      "modifier": 4,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Perception",
+      "modifier": 4,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 3,
+      "name": "Survival",
+      "modifier": 7,
+      "statKey": "WIS"
+    },
+    {
+      "proficiencyLevel": 4,
+      "name": "Deception",
+      "modifier": 18,
+      "statKey": "CHA"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Intimidation",
+      "modifier": 9,
+      "statKey": "CHA"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Performance",
+      "modifier": 9,
+      "statKey": "CHA"
+    },
+    {
+      "proficiencyLevel": 2,
+      "name": "Persuasion",
+      "modifier": 9,
+      "statKey": "CHA"
+    }
+  ],
+  "spells": [
+    [
+      {
+        "name": "Mage Hand",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 minute",
+        "page": "PHB 256",
+        "source": "Bard",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/S"
+      },
+      {
+        "name": "Message",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 round",
+        "page": "PHB 259",
+        "source": "Bard",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1Rnd, V/S/M"
+      },
+      {
+        "name": "Prestidigitation",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 267",
+        "source": "Bard",
+        "range": "10 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Vicious Mockery",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 285",
+        "source": "Bard",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V"
+      },
+      {
+        "name": "Eldritch Blast",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": true,
+        "toHit": 14,
+        "attackType": "Ranged",
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 237",
+        "source": "Warlock",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "Count: 4, V/S"
+      },
+      {
+        "name": "Chill Touch",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": true,
+        "toHit": 14,
+        "attackType": "Ranged",
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 round",
+        "page": "PHB 221",
+        "source": "Warlock",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1Rnd, V/S"
+      },
+      {
+        "name": "Light",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 255",
+        "source": "Staff of the Magi",
+        "range": "Touch/20 ft. Sphere",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, 20 ft. Sphere, V/M"
+      },
+      {
+        "name": "Mage Hand",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 minute",
+        "page": "PHB 256",
+        "source": "Staff of the Magi",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1m, V/S"
+      }
+    ],
+    [
+      {
+        "name": "Healing Word",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1BA",
+        "duration": "Instantaneous",
+        "page": "PHB 250",
+        "source": "Bard",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V"
+      },
+      {
+        "name": "Hellish Rebuke",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1R",
+        "duration": "Instantaneous",
+        "page": "PHB 250",
+        "source": "Warlock",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S"
+      },
+      {
+        "name": "Hex",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CHA",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1BA",
+        "duration": "Concentration, up to 1 minute",
+        "page": "",
+        "source": "Warlock",
+        "range": "90 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Charm Person",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 221",
+        "source": "Warlock",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      },
+      {
+        "name": "Detect Magic",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 231",
+        "source": "Staff of the Magi",
+        "range": "Self/30 ft. Sphere",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, 30 ft. Sphere, V/S"
+      },
+      {
+        "name": "Protection from Evil and Good",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 270",
+        "source": "Staff of the Magi",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, V/S/M"
+      },
+      {
+        "name": "Disguise Self",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 233",
+        "source": "Eldritch Invocations",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V/S"
+      }
+    ],
+    [
+      {
+        "name": "Arcane Lock",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Until dispelled",
+        "page": "PHB 215",
+        "source": "Staff of the Magi",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: Until Dispelled, V/S/M"
+      },
+      {
+        "name": "Enlarge/Reduce",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 237",
+        "source": "Staff of the Magi",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Flaming Sphere",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 242",
+        "source": "Staff of the Magi",
+        "range": "60 ft./5 ft. Sphere",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "2 Charges (38/50), D: 1m, 5 ft. Sphere, V/S/M"
+      },
+      {
+        "name": "Invisibility",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 254",
+        "source": "Staff of the Magi",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "2 Charges (38/50), D: 1h, V/S/M"
+      },
+      {
+        "name": "Knock",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 254",
+        "source": "Staff of the Magi",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "2 Charges (38/50), V"
+      },
+      {
+        "name": "Web",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 287",
+        "source": "Staff of the Magi",
+        "range": "60 ft./20 ft. Cube",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "2 Charges (38/50), D: 1h, 20 ft. Cube, V/S/M"
+      }
+    ],
+    [
+      {
+        "name": "Psionic Blast",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "",
+        "source": "Bard",
+        "range": "Self/30 ft. Cone",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "30 ft. Cone, V"
+      },
+      {
+        "name": "Dispel Magic",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 234",
+        "source": "Staff of the Magi",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "3 Charges (38/50), Special: (See Description)*, V/S"
+      },
+      {
+        "name": "Counterspell",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "S",
+        "castingTime": "1R",
+        "duration": "Instantaneous",
+        "page": "PHB 228",
+        "source": "Magical Secrets",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "Special: (See Description)*, S"
+      },
+      {
+        "name": "Spirit Guardians",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 278",
+        "source": "Magical Secrets",
+        "range": "Self/15 ft. Sphere",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, 15 ft. Sphere, V/S/M"
+      }
+    ],
+    [
+      {
+        "name": "Polymorph",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 266",
+        "source": "Bard",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1h, V/S/M"
+      },
+      {
+        "name": "Ice Storm",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 252",
+        "source": "Staff of the Magi",
+        "range": "300 ft./20 ft. Cylinder",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "4 Charges (38/50), 20 ft. Cylinder, V/S/M"
+      },
+      {
+        "name": "Wall of Fire",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 285",
+        "source": "Staff of the Magi",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "4 Charges (38/50), D: 1m, V/S/M"
+      }
+    ],
+    [
+      {
+        "name": "Greater Restoration",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 246",
+        "source": "Bard",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S/M"
+      },
+      {
+        "name": "Synaptic Static",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "INT",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "",
+        "source": "Bard",
+        "range": "120 ft./20 ft. Sphere",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "20 ft. Sphere, V/S"
+      },
+      {
+        "name": "Animate Objects",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 213",
+        "source": "Bard",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S"
+      },
+      {
+        "name": "Mass Cure Wounds",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 258",
+        "source": "Bard",
+        "range": "60 ft./30 ft. Sphere",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "30 ft. Sphere, V/S"
+      },
+      {
+        "name": "Hold Monster",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 251",
+        "source": "Bard",
+        "range": "90 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S/M"
+      },
+      {
+        "name": "Conjure Elemental",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1m",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 225",
+        "source": "Staff of the Magi",
+        "range": "90 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "7 Charges (38/50), Special: (See Description)*, D: 1h, V/S/M"
+      },
+      {
+        "name": "Passwall",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 264",
+        "source": "Staff of the Magi",
+        "range": "30 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "5 Charges (38/50), D: 1h, V/S/M"
+      },
+      {
+        "name": "Telekinesis",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 280",
+        "source": "Staff of the Magi",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "5 Charges (38/50), D: 10m, V/S"
+      },
+      {
+        "name": "Wall of Force",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 10 minutes",
+        "page": "PHB 285",
+        "source": "Magical Secrets",
+        "range": "120 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 10m, V/S/M"
+      }
+    ],
+    [
+      {
+        "name": "Eyebite",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 minute",
+        "page": "PHB 238",
+        "source": "Bard",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "D: 1m, V/S"
+      },
+      {
+        "name": "Chain Lightning",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 221",
+        "source": "Magical Secrets",
+        "range": "150 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S/M"
+      }
+    ],
+    [
+      {
+        "name": "Etherealness",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "8 hours",
+        "page": "PHB 238",
+        "source": "Bard",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 8h, V/S"
+      },
+      {
+        "name": "Resurrection",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1h",
+        "duration": "Instantaneous",
+        "page": "PHB 272",
+        "source": "Bard",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S/M"
+      },
+      {
+        "name": "Teleport",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 281",
+        "source": "Bard",
+        "range": "10 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V"
+      },
+      {
+        "name": "Fireball",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 241",
+        "source": "Staff of the Magi",
+        "range": "150 ft./20 ft. Sphere",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "7 Charges (38/50), 20 ft. Sphere, V/S/M"
+      },
+      {
+        "name": "Lightning Bolt",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "DEX",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 255",
+        "source": "Staff of the Magi",
+        "range": "Self/100 ft. Line",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "7 Charges (38/50), 100 ft. Line, V/S/M"
+      },
+      {
+        "name": "Plane Shift",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CHA",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 266",
+        "source": "Staff of the Magi",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "7 Charges (38/50), V/S/M"
+      },
+      {
+        "name": "Finger of Death",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "CON",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 241",
+        "source": "Magical Secrets",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V/S"
+      }
+    ],
+    [
+      {
+        "name": "Glibness",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "1 hour",
+        "page": "PHB 245",
+        "source": "Bard",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 1h, V"
+      },
+      {
+        "name": "Dominate Monster",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": true,
+        "attackSaveStatKey": "WIS",
+        "attackSaveValue": 20,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S",
+        "castingTime": "1A",
+        "duration": "Concentration, up to 1 hour",
+        "page": "PHB 235",
+        "source": "Bard",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": true,
+        "notes": "Ext. D: (See Description)*, D: 1h, V/S"
+      }
+    ],
+    [
+      {
+        "name": "Foresight",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V,S,M",
+        "castingTime": "1m",
+        "duration": "8 hours",
+        "page": "PHB 244",
+        "source": "Bard",
+        "range": "Touch",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "D: 8h, V/S/M"
+      },
+      {
+        "name": "Power Word Kill",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 266",
+        "source": "Bard",
+        "range": "60 ft.",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V"
+      },
+      {
+        "name": "Time Stop",
+        "canPrepare": false,
+        "alwaysPrepared": false,
+        "requiresSavingThrow": false,
+        "attackSaveStatKey": null,
+        "attackSaveValue": null,
+        "requiresAttackRoll": false,
+        "toHit": null,
+        "attackType": null,
+        "components": "V",
+        "castingTime": "1A",
+        "duration": "Instantaneous",
+        "page": "PHB 283",
+        "source": "Magical Secrets",
+        "range": "Self",
+        "isRitual": false,
+        "isConcentration": false,
+        "notes": "V"
+      }
+    ]
+  ],
+  "spellSlots": [
+    {
+      "combined": [],
+      "spell": 0,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        4,
+        2
+      ],
+      "spell": 4,
+      "pactMagic": 2
+    },
+    {
+      "combined": [
+        3
+      ],
+      "spell": 3,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        3
+      ],
+      "spell": 3,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        3
+      ],
+      "spell": 3,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        3
+      ],
+      "spell": 3,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        1
+      ],
+      "spell": 1,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        1
+      ],
+      "spell": 1,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        1
+      ],
+      "spell": 1,
+      "pactMagic": 0
+    },
+    {
+      "combined": [
+        1
+      ],
+      "spell": 1,
+      "pactMagic": 0
+    }
+  ],
+  "actions": [
+    {
+      "type": 1,
+      "label": "Actions",
+      "actions": [
+        {
+          "name": "Countercharm",
+          "limitedUse": null,
+          "snippet": "As an action, you can perform until the end of your next turn. During that time, you and any friendly creatures within 30 ft. that can hear you gain advantage on saving throws against being frightened or charmed.",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Jumping Fury",
+          "limitedUse": {
+            "resetType": 1,
+            "maxUses": 1
+          },
+          "snippet": "",
+          "type": 3,
+          "activation": "1 Action"
+        },
+        {
+          "name": "Unarmed Strike",
+          "limitedUse": null,
+          "snippet": "You make a melee attack that involves using your body to deal one of the following effects:\r\n<em><strong>Damage.</strong></em> You make an attack roll against the creature, and on a hit, you deal 1 + STR Bludgeoning damage.\r\n<em><strong>Grapple.</strong></em> The target must succeed on a Str./Dex. (it chooses which) saving throw (DC = 8 + Prof. Bonus + Str.) or it has the Grappled condition.\r\n<em><strong>Shove.</strong></em> The target must succeed on a Str./Dex. (it chooses which) saving throw (DC = 8 + Prof. Bonus + Str.) or you can either push it 5 ft. away or cause it to have the Prone condition.",
+          "type": 1,
+          "activation": "1 Action"
+        }
+      ],
+      "spells": []
+    },
+    {
+      "type": 3,
+      "label": "Bonus Actions",
+      "actions": [
+        {
+          "name": "Bardic Inspiration",
+          "limitedUse": {
+            "resetType": 1,
+            "maxUses": 6
+          },
+          "snippet": "As a bonus action, a creature (other than yourself) within 60 ft. that can hear you gains an inspiration die (1d12). For 10 minutes, the creature can add it to one ability check, attack roll, or saving throw. This can be added after seeing the roll, but before knowing the outcome.",
+          "type": 3,
+          "activation": "1 Bonus Action"
+        },
+        {
+          "name": "Tentacle of the Deep",
+          "limitedUse": {
+            "resetType": 2,
+            "maxUses": 6
+          },
+          "snippet": "At 1st level, you can magically summon a spectral tentacle that strikes at your foes. As a bonus action, you create a 10-foot-long tentacle at a point you can see within 60 feet of you. The tentacle lasts for 1 minute or until you use this feature to create another tentacle.",
+          "type": 3,
+          "activation": "1 Bonus Action"
+        }
+      ],
+      "spells": []
+    },
+    {
+      "type": 4,
+      "label": "Reactions",
+      "actions": [
+        {
+          "name": "Combat Inspiration",
+          "limitedUse": null,
+          "snippet": "A creature that has a Bardic Inspiration die from you can roll that die and add the number rolled to a weapon damage roll it just made. Alternatively, when an attack roll is made against the creature, it can use its reaction to roll the Bardic Inspiration die and add the number rolled to its AC against that attack, after seeing the roll but before knowing whether it hits or misses.",
+          "type": 3,
+          "activation": "1 Reaction"
+        }
+      ],
+      "spells": []
+    },
+    {
+      "type": 8,
+      "label": "Special",
+      "actions": [
+        {
+          "name": "Battle Magic",
+          "limitedUse": null,
+          "snippet": "When you use your action to cast a bard spell, you can make one weapon attack as a bonus action.",
+          "type": 3,
+          "activation": "Special"
+        }
+      ],
+      "spells": []
+    }
+  ],
+  "attunedItems": [
+    {
+      "name": "Psychic Blade",
+      "quantity": 1,
+      "weight": 6
+    },
+    {
+      "name": "Staff of the Magi",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Ghost Step Tattoo",
+      "quantity": 1,
+      "weight": 0
+    }
+  ],
+  "classes": [
+    {
+      "name": "Bard",
+      "level": 18
+    },
+    {
+      "name": "Warlock",
+      "level": 2
+    }
+  ],
+  "classFeatures": [
+    {
+      "className": "Bard",
+      "level": 18,
+      "features": [
+        {
+          "name": "Hit Points",
+          "page": "PHB 52",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Proficiencies",
+          "page": "PHB 52",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Spellcasting",
+          "page": "PHB 52",
+          "levelScale": null,
+          "snippet": "You can cast known bard spells using CHA as your spellcasting modifier (Spell DC 20, Spell Attack +12) and known bard spells as rituals if they have the ritual tag. You can use a musical instrument as a spellcasting focus.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Bardic Inspiration",
+          "page": "PHB 53",
+          "levelScale": {
+            "id": 8,
+            "level": 15,
+            "description": "d12",
+            "dice": {
+              "diceCount": 1,
+              "diceValue": 12,
+              "diceMultiplier": null,
+              "fixedValue": null,
+              "diceString": "1d12"
+            },
+            "fixedValue": null
+          },
+          "snippet": "As a bonus action, a creature (other than you) within 60 ft. that can hear you gains an inspiration die (1d12). For 10 minutes, the creature can add it to one ability check, attack roll, or saving throw. This can be added after seeing the roll, but before knowing the outcome.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Bardic Inspiration",
+              "limitedUse": {
+                "resetType": 1,
+                "maxUses": 6
+              },
+              "snippet": "As a bonus action, a creature (other than yourself) within 60 ft. that can hear you gains an inspiration die (1d12). For 10 minutes, the creature can add it to one ability check, attack roll, or saving throw. This can be added after seeing the roll, but before knowing the outcome.",
+              "type": 3,
+              "activation": "1 Bonus Action"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Jack of All Trades",
+          "page": "PHB 54",
+          "levelScale": null,
+          "snippet": "You can add half your proficiency bonus, rounded down ( +3 ), to any ability check you make that doesn\u2019t already include it.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Song of Rest",
+          "page": "PHB 54",
+          "levelScale": {
+            "id": 11207,
+            "level": 17,
+            "description": "+1d12 HP",
+            "dice": {
+              "diceCount": 1,
+              "diceValue": 12,
+              "diceMultiplier": null,
+              "fixedValue": null,
+              "diceString": "1d12"
+            },
+            "fixedValue": null
+          },
+          "snippet": "If you or any friendly creatures who can hear your performance regain hit points at the end of the short rest by spending one or more Hit Dice, each of those creatures regains an extra 1d12 hit points.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Bard College",
+          "page": "PHB 54",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": [
+            {
+              "type": 7,
+              "value": "College of Valor"
+            }
+          ]
+        },
+        {
+          "name": "Expertise",
+          "page": "PHB 54",
+          "levelScale": null,
+          "snippet": "Your proficiency bonus is doubled for any ability check you make with chosen proficiencies (2 at 3rd and 10th level).",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Bonus Proficiencies",
+          "page": "",
+          "levelScale": null,
+          "snippet": "You gain proficiency with medium armor, shields, and martial weapons.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Combat Inspiration",
+          "page": "",
+          "levelScale": null,
+          "snippet": "A creature that has a Bardic Inspiration die from you can roll that die and add the number rolled to a weapon damage roll it just made. Alternatively, when an attack roll is made against the creature, it can use its reaction to roll the Bardic Inspiration die and add the number rolled to its AC against that attack, after seeing the roll but before knowing whether it hits or misses.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Combat Inspiration",
+              "limitedUse": null,
+              "snippet": "A creature that has a Bardic Inspiration die from you can roll that die and add the number rolled to a weapon damage roll it just made. Alternatively, when an attack roll is made against the creature, it can use its reaction to roll the Bardic Inspiration die and add the number rolled to its AC against that attack, after seeing the roll but before knowing whether it hits or misses.",
+              "type": 3,
+              "activation": "1 Reaction"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Ability Score Improvement",
+          "page": "PHB 54",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Font of Inspiration",
+          "page": "PHB",
+          "levelScale": null,
+          "snippet": "You regain all of your expended uses of Bardic Inspiration when you finish a short or long rest.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Countercharm",
+          "page": "PHB",
+          "levelScale": null,
+          "snippet": "As an action, you can perform until the end of your next turn. During that time, you and any friendly creatures within 30 ft. that can hear you gain advantage on saving throws against being frightened or charmed.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Countercharm",
+              "limitedUse": null,
+              "snippet": "As an action, you can perform until the end of your next turn. During that time, you and any friendly creatures within 30 ft. that can hear you gain advantage on saving throws against being frightened or charmed.",
+              "type": 3,
+              "activation": "1 Action"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Extra Attack",
+          "page": "",
+          "levelScale": null,
+          "snippet": "You can attack twice, instead of once, whenever you take the Attack action on your turn.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Magical Secrets",
+          "page": "PHB 54",
+          "levelScale": null,
+          "snippet": "You can add spells from any class lists as bard spells to your known spells (choose 2 at 10th, 14th, and 18th level).",
+          "options": [],
+          "spells": [
+            {
+              "name": "Spirit Guardians",
+              "level": 3,
+              "limitedUse": null
+            },
+            {
+              "name": "Time Stop",
+              "level": 9,
+              "limitedUse": null
+            }
+          ],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Battle Magic",
+          "page": "",
+          "levelScale": null,
+          "snippet": "When you use your action to cast a bard spell, you can make one weapon attack as a bonus action.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Battle Magic",
+              "limitedUse": null,
+              "snippet": "When you use your action to cast a bard spell, you can make one weapon attack as a bonus action.",
+              "type": 3,
+              "activation": "Special"
+            }
+          ],
+          "choices": []
+        }
+      ]
+    },
+    {
+      "className": "Warlock",
+      "level": 2,
+      "features": [
+        {
+          "name": "Hit Points",
+          "page": "PHB 106",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Proficiencies",
+          "page": "PHB 107",
+          "levelScale": null,
+          "snippet": "",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Otherworldly Patron",
+          "page": "PHB 107",
+          "levelScale": null,
+          "snippet": "You have struck a bargain with an otherworldly being.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": [
+            {
+              "type": 7,
+              "value": "Fathomless"
+            }
+          ]
+        },
+        {
+          "name": "Pact Magic",
+          "page": "PHB 107",
+          "levelScale": null,
+          "snippet": "You can cast known warlock spells using CHA as your spellcasting modifier (Spell DC 20, Spell Attack +12). You can use an arcane focus as a spellcasting focus.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Expanded Spell List",
+          "page": "",
+          "levelScale": null,
+          "snippet": "Additional spells are added to the warlock spell list for you.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Gift of the Sea",
+          "page": "",
+          "levelScale": null,
+          "snippet": "At 1st level, you gain a swimming speed of 40 feet, and you can breathe underwater.",
+          "options": [],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        },
+        {
+          "name": "Tentacle of the Deep",
+          "page": "",
+          "levelScale": null,
+          "snippet": "At 1st level, you can magically summon a spectral tentacle that strikes at your foes. As a bonus action, you create a 10-foot-long tentacle at a point you can see within 60 feet of you. The tentacle lasts for 1 minute or until you use this feature to create another tentacle.",
+          "options": [],
+          "spells": [],
+          "actions": [
+            {
+              "name": "Tentacle of the Deep",
+              "limitedUse": {
+                "resetType": 2,
+                "maxUses": 6
+              },
+              "snippet": "At 1st level, you can magically summon a spectral tentacle that strikes at your foes. As a bonus action, you create a 10-foot-long tentacle at a point you can see within 60 feet of you. The tentacle lasts for 1 minute or until you use this feature to create another tentacle.",
+              "type": 3,
+              "activation": "1 Bonus Action"
+            }
+          ],
+          "choices": []
+        },
+        {
+          "name": "Eldritch Invocations",
+          "page": "PHB 107",
+          "levelScale": null,
+          "snippet": "You learn fragments of forbidden knowledge that imbue you with an abiding magical ability.",
+          "options": [
+            {
+              "name": "Agonizing Blast",
+              "page": "PHB 110",
+              "snippet": "When you cast eldritch blast, add +6 to the damage it deals on a hit.",
+              "spells": [],
+              "actions": []
+            },
+            {
+              "name": "Mask of Many Faces",
+              "page": "PHB 111",
+              "snippet": "You can cast disguise self at will, without expending a spell slot.",
+              "spells": [
+                {
+                  "name": "Disguise Self",
+                  "level": 1,
+                  "limitedUse": null
+                }
+              ],
+              "actions": []
+            }
+          ],
+          "spells": [],
+          "actions": [],
+          "choices": []
+        }
+      ]
+    }
+  ],
+  "feats": [],
+  "items": [
+    {
+      "name": "Broom of Flying",
+      "quantity": 1,
+      "weight": 3
+    },
+    {
+      "name": "Tome of Leadership and Influence",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Blade of the Skull",
+      "quantity": 1,
+      "weight": 2
+    },
+    {
+      "name": "Psychic Blade",
+      "quantity": 1,
+      "weight": 6
+    },
+    {
+      "name": "Xana's Coat",
+      "quantity": 1,
+      "weight": 10
+    },
+    {
+      "name": "Candle of Keyla",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Mac-Fuirmidh Cittern",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Spear of Shadows",
+      "quantity": 1,
+      "weight": 3
+    },
+    {
+      "name": "Dagger of Sunset",
+      "quantity": 1,
+      "weight": 1
+    },
+    {
+      "name": "Axe of the Headless",
+      "quantity": 1,
+      "weight": 7
+    },
+    {
+      "name": "Shield",
+      "quantity": 1,
+      "weight": 6
+    },
+    {
+      "name": "Rewind Pocket watch",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "1 hour coin",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "10 minute coin",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Focus Belt",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Book of Countdown Timer",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Bean and Dark Bean",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "illusory comprehend language suggestion",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Backpack",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Bedroll",
+      "quantity": 1,
+      "weight": 7
+    },
+    {
+      "name": "Clothes, Costume",
+      "quantity": 2,
+      "weight": 8
+    },
+    {
+      "name": "Candle",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Rations (1 day)",
+      "quantity": 5,
+      "weight": 10
+    },
+    {
+      "name": "Waterskin",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Disguise Kit",
+      "quantity": 1,
+      "weight": 3
+    },
+    {
+      "name": "Bagpipes",
+      "quantity": 1,
+      "weight": 6
+    },
+    {
+      "name": "Dagger",
+      "quantity": 1,
+      "weight": 1
+    },
+    {
+      "name": "Leatherworker's Tools",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Shovel",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Pot, Iron",
+      "quantity": 1,
+      "weight": 10
+    },
+    {
+      "name": "Clothes, Common",
+      "quantity": 1,
+      "weight": 3
+    },
+    {
+      "name": "Crossbow, Light",
+      "quantity": 1,
+      "weight": 5
+    },
+    {
+      "name": "Crossbow Bolts",
+      "quantity": 20,
+      "weight": 1.5
+    },
+    {
+      "name": "Diamond",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Caltrops (bag of 20)",
+      "quantity": 40,
+      "weight": 4
+    },
+    {
+      "name": "Blunderbuss (Exandria)",
+      "quantity": 1,
+      "weight": 10
+    },
+    {
+      "name": "Cal's Card",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Diamond Dust",
+      "quantity": 0,
+      "weight": 0
+    },
+    {
+      "name": "Fireball Whiskey",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Bronze Dragon Wyrmling Scale",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Brass key",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Frog & Yuan Ti vial",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Tea bag",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Charcoal",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Death Note",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Mushroom (Dubious)",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Beast Pellet",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Voidic Essence",
+      "quantity": 0,
+      "weight": 0
+    },
+    {
+      "name": "Giant demon eye",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Blunderbus",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Form Points",
+      "quantity": 4,
+      "weight": 0
+    },
+    {
+      "name": "Reality Point",
+      "quantity": 3,
+      "weight": 0
+    },
+    {
+      "name": "Staff of the Magi",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Abyssal Armor of the Forgotten Emperor",
+      "quantity": 1,
+      "weight": 20
+    },
+    {
+      "name": "Ghost Step Tattoo",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Data card",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Rewind Pocket watch",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "1 hour coin",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "10 minute coin",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Focus Belt",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Book of Countdown Timer",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Bean and Dark Bean",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "illusory comprehend language suggestion",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Giant demon eye",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Voidic Essence",
+      "quantity": 0,
+      "weight": 0
+    },
+    {
+      "name": "Blunderbus",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Beast Pellet",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Death Note",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Charcoal",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Tea bag",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Frog & Yuan Ti vial",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Brass key",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Bronze Dragon Wyrmling Scale",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Fireball Whiskey",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Diamond Dust",
+      "quantity": 0,
+      "weight": 0
+    },
+    {
+      "name": "Mushroom (Dubious)",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Form Points",
+      "quantity": 4,
+      "weight": 0
+    },
+    {
+      "name": "Cal's Card",
+      "quantity": 1,
+      "weight": 0
+    },
+    {
+      "name": "Reality Point",
+      "quantity": 3,
+      "weight": 0
+    },
+    {
+      "name": "Data card",
+      "quantity": 1,
+      "weight": 0
+    }
+  ],
+  "race": "Nganha",
+  "racialTraits": [
+    {
+      "name": "Darkvision",
+      "page": "",
+      "snippet": "You can see in darkness (shades of gray) up to 60 ft.",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Ability Score Increase",
+      "page": "",
+      "snippet": "Your Dexterity increases by 2 and your Strength increases by 1",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Languages Spoken",
+      "page": "",
+      "snippet": "Common and Furgari",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Alignment",
+      "page": "",
+      "snippet": "",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Speed",
+      "page": "",
+      "snippet": "",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Jumping Fury",
+      "page": "",
+      "snippet": "Once per long rest, you get advantage when making a melee attack while jumping onto an opponent. ",
+      "options": [],
+      "spells": [],
+      "actions": [
+        {
+          "name": "Jumping Fury",
+          "limitedUse": {
+            "resetType": 1,
+            "maxUses": 1
+          },
+          "snippet": "",
+          "type": 3,
+          "activation": "1 Action"
+        }
+      ]
+    },
+    {
+      "name": "Age",
+      "page": "",
+      "snippet": "",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Hunter's Grace",
+      "page": "",
+      "snippet": "You gain proficiency with the stealth skill",
+      "options": [],
+      "spells": [],
+      "actions": []
+    },
+    {
+      "name": "Size",
+      "page": "",
+      "snippet": "",
+      "options": [],
+      "spells": [],
+      "actions": []
+    }
+  ],
+  "savingThrowSummaries": [
+    "Advantage Against Spells"
+  ],
+  "background": "Folk Hero",
+  "defenses": {
+    "resistances": [],
+    "immunities": [],
+    "vulnerabilities": []
+  },
+  "hitDice": [
+    {
+      "dice": {
+        "diceCount": 18,
+        "diceValue": 8,
+        "diceMultiplier": null,
+        "diceString": null,
+        "fixedValue": null
+      },
+      "diceString": "18d8"
+    },
+    {
+      "dice": {
+        "diceCount": 2,
+        "diceValue": 8,
+        "diceMultiplier": null,
+        "diceString": null,
+        "fixedValue": null
+      },
+      "diceString": "2d8"
+    }
+  ],
+  "hitPointMax": 114,
+  "passivePerception": 14,
+  "passiveInsight": 14,
+  "passiveInvestigation": 15,
+  "proficiencies": [
+    "Acrobatics",
+    "Animal Handling",
+    "Bagpipes",
+    "Brewer's Supplies",
+    "Charisma Saving Throws",
+    "Crossbow, Hand",
+    "Deception",
+    "Dexterity Saving Throws",
+    "Light Armor",
+    "Longsword",
+    "Lyre",
+    "Martial Weapons",
+    "Medium Armor",
+    "Pan Flute",
+    "Rapier",
+    "Shields",
+    "Shortsword",
+    "Simple Weapons",
+    "Sleight of Hand",
+    "Stealth",
+    "Survival",
+    "Vehicles (Land)"
+  ],
+  "proficiencyGroups": [
+    {
+      "label": "Armor",
+      "proficiencies": [
+        "Light Armor",
+        "Medium Armor",
+        "Shields"
+      ]
+    },
+    {
+      "label": "Weapons",
+      "proficiencies": [
+        "Martial Weapons",
+        "Simple Weapons"
+      ]
+    },
+    {
+      "label": "Tools",
+      "proficiencies": [
+        "Bagpipes",
+        "Brewer's Supplies",
+        "Lyre",
+        "Pan Flute",
+        "Vehicles (Land)"
+      ]
+    },
+    {
+      "label": "Languages",
+      "proficiencies": [
+        "Common",
+        "Furgari"
+      ]
+    }
+  ],
+  "spellcastingInfo": {
+    "classNames": [
+      "Bard",
+      "Warlock"
+    ],
+    "spellcastingAbilities": [
+      "CHA",
+      "CHA"
+    ],
+    "spellSaveDifficulties": [
+      20,
+      20
+    ],
+    "spellAttackBonuses": [
+      14,
+      14
+    ]
+  },
+  "armorClass": 19,
+  "encumberedWeight": 150,
+  "initiative": 5,
+  "pushDragLiftWeight": 300,
+  "senses": [
+    {
+      "label": "Blindsight",
+      "distance": 0
+    },
+    {
+      "label": "Darkvision",
+      "distance": 0
+    },
+    {
+      "label": "Tremorsense",
+      "distance": 0
+    },
+    {
+      "label": "Truesight",
+      "distance": 0
+    },
+    {
+      "label": "Unknown",
+      "distance": 0
+    }
+  ],
+  "speeds": [
+    {
+      "distance": 25,
+      "type": 1,
+      "source": "",
+      "name": "Walking"
+    },
+    {
+      "distance": 50,
+      "type": 4,
+      "source": "",
+      "name": "Flying"
+    },
+    {
+      "distance": 25,
+      "type": 3,
+      "source": "",
+      "name": "Climbing"
+    },
+    {
+      "distance": 0,
+      "type": 2,
+      "source": "",
+      "name": "Burrowing"
+    },
+    {
+      "distance": 50,
+      "type": 5,
+      "source": null,
+      "name": "Swimming"
+    }
+  ],
+  "stats": [
+    {
+      "display": {
+        "primary": "+0",
+        "secondary": "10"
+      },
+      "score": 10,
+      "modifier": 0,
+      "savingThrow": 0,
+      "savingThrowProficiencyLevel": 1,
+      "key": "str",
+      "name": "Strength"
+    },
+    {
+      "display": {
+        "primary": "+2",
+        "secondary": "15"
+      },
+      "score": 15,
+      "modifier": 2,
+      "savingThrow": 8,
+      "savingThrowProficiencyLevel": 3,
+      "key": "dex",
+      "name": "Dexterity"
+    },
+    {
+      "display": {
+        "primary": "+1",
+        "secondary": "12"
+      },
+      "score": 12,
+      "modifier": 1,
+      "savingThrow": 1,
+      "savingThrowProficiencyLevel": 1,
+      "key": "con",
+      "name": "Constitution"
+    },
+    {
+      "display": {
+        "primary": "+2",
+        "secondary": "14"
+      },
+      "score": 14,
+      "modifier": 2,
+      "savingThrow": 2,
+      "savingThrowProficiencyLevel": 1,
+      "key": "int",
+      "name": "Intelligence"
+    },
+    {
+      "display": {
+        "primary": "+1",
+        "secondary": "12"
+      },
+      "score": 12,
+      "modifier": 1,
+      "savingThrow": 1,
+      "savingThrowProficiencyLevel": 1,
+      "key": "wis",
+      "name": "Wisdom"
+    },
+    {
+      "display": {
+        "primary": "+6",
+        "secondary": "22"
+      },
+      "score": 22,
+      "modifier": 6,
+      "savingThrow": 12,
+      "savingThrowProficiencyLevel": 3,
+      "key": "cha",
+      "name": "Charisma"
+    }
+  ],
+  "totalWeight": 146.5,
+  "xp": "(Milestone)",
+  "characteristics": {
+    "age": null,
+    "height": null,
+    "weight": null,
+    "eyes": null,
+    "skin": null,
+    "hair": null,
+    "size": "Small",
+    "faith": "",
+    "gender": null,
+    "alignment": "Chaotic Neutral"
+  },
+  "currencies": {
+    "cp": 0,
+    "sp": 0,
+    "gp": 109,
+    "ep": 0,
+    "pp": 0
+  },
+  "languages": [
+    "Common"
+  ],
+  "name": "Franklin the Time Killer",
+  "notes": {
+    "allies": null,
+    "personalPossessions": "\n",
+    "otherHoldings": null,
+    "organizations": "Djose",
+    "enemies": null,
+    "backstory": "Early age\nFranklin grew up in a quiet village of other Frugari in between Miyakami and Mysticia. From an early age is was clear that he enjoyed being the center of attention and an excellent liar, which helped spur his love for melodrama and music. He spent many years attempting to wow those in his village with songs of courage and love, but secretly wished that one day he would be the subject of such songs. After exhausting his talents on the people of his village, he was encouraged to share his talent for the bagpipes with the world. Realizing he had \u201coutgrown his lily pad\u201d, he left the village, much to its inhabitants sadness.\n\n\n\n\nThe Void\n\nFranklin never did take the void as seriously as he should. He sees it as the inspiration for a somber song or two, but after the loss of several villagers to the Void stirred something inside him. He recently began to realize that the defeat of the void would be the ultimate heroic act that would surely get him noticed and immortalized in song. He now seeks \u201csidekicks\u201d to \u201cassist\u201d him on his journey to defeat the evil. Hopefully their names aren\u2019t easier to rhyme than Franklin\u2026 \n\n\n\nImportant People\n\nAs a rule, Franklin does not like to get too attached to those around him since that could mean someone else has a chance at the spotlight. However, there is one young frugari that caught his eye on several occasions. Chelsea the frugari maid has been his pursuit for years, if only because she refuses every time. He also looks up to his mentor and teacher Sid, who taught him everything he knew about the bagpipes and performing. He hopes that in his quest to become a famous folk hero he will one day earn both their love and respect.\n\n\n",
+    "otherNotes": "Currently have 5 FP\nLevels up at same level\nForm Point = FP, get them from beating bosses\nCosts a BA and leave remaining actions\nWears off over time, 1d4 hours for 1 FP, Until next LR for 2 FP\n\nAC changes with transformation, HP can increase\n\n\ntrial of insanity home of trial cathedral of blood multiple beasts void gives us eyes to see madness\n"
+  },
+  "proficiencyBonus": 6,
+  "traits": {
+    "personalityTraits": "I get bored easily. When am I going to get on with my destiny?\nI misuse long words in an attempt to sound smarter.",
+    "ideals": "Freedom. Tyrants must not be allowed to oppress the people. (Chaotic)",
+    "bonds": "I wish my childhood sweetheart had come with me to pursue my destiny.",
+    "flaws": "I have a weakness for the vices of the city, especially hard drink.",
+    "appearance": null
+  }
+}
